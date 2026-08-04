@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: pr-summarizer-service
+
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4o
+          temperature: 0.3
+
+  task:
+    execution:
+      pool:
+        core-size: 4
+        max-size: 8
+        queue-capacity: 50
+      thread-name-prefix: webhook-async-
+
+github:
+  auth:
+    token: ${GITHUB_TOKEN}
+  webhook:
+    secret: ${GITHUB_WEBHOOK_SECRET}
+  api:
+    base-url: https://api.github.com
+
+logging:
+  level:
+    com.example.prsummarizer: DEBUG
