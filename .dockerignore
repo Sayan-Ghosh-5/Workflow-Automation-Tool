@@ -1,0 +1,12 @@
+target/
+*.class
+.git
+.gitignore
+.idea/
+.mvn/
+*.iml
+Dockerfile
+.dockerignore
+HELP.md
+mvnw
+mvnw.cmd
